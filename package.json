@@ -1,0 +1,56 @@
+{
+  "name": "supun-ai",
+  "version": "1.0.0",
+  "description": "Supun AI v1 - Multi-tool AI Agent npm package with full Sinhala & Singlish support, powered by Duck.ai, Pollinations AI, Google/DDG/Bing Search, Web Scraper, YouTube Downloader, Image Generator, and AI Music Generator.",
+  "main": "src/index.js",
+  "types": "index.d.ts",
+  "bin": {
+    "supun-ai": "bin/cli.js"
+  },
+  "files": [
+    "src/",
+    "bin/",
+    "index.d.ts",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "test": "node --test test/agent.test.js"
+  },
+  "keywords": [
+    "supun-ai",
+    "ai-agent",
+    "sinhala-ai",
+    "singlish",
+    "chatbot",
+    "scraper",
+    "duckai",
+    "pollinations",
+    "aisong",
+    "ytdl",
+    "google-search"
+  ],
+  "author": "@Supunfernando",
+  "homepage": "https://supunofc.site",
+  "repository": {
+    "type": "git",
+    "url": "https://supunofc.site"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cheerio": "^1.0.0",
+    "express": "^4.21.2"
+  },
+  "optionalDependencies": {
+    "puppeteer": "^23.11.1",
+    "puppeteer-core": "^23.11.1",
+    "@sparticuz/chromium": "^131.0.1"
+  }
+}
